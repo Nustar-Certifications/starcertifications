@@ -7,7 +7,7 @@ loadEnv(dirname(__DIR__, 2) . DIRECTORY_SEPARATOR . '.env');
 $hostname = env('DB_HOST', 'localhost');
 $username = env('DB_USER', 'root');
 $password = env('DB_PASSWORD', '');
-$dbname = env('DB_NAME', 'starcertificatio_star');
+$dbname = env('DB_NAME', 'starcertifications_db');
 
 $con = mysqli_connect($hostname, $username, $password, $dbname);
 

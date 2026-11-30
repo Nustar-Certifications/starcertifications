@@ -1,0 +1,24 @@
+# Local secrets — DB user/password yahi update karein (git push par commit nahi hoga)
+.env
+.env.local
+.env.*.local
+
+# Example template repo mein reh sakta hai
+!.env.example
+
+# PHP / server logs
+error_log
+**/error_log
+*.log
+
+# OS & editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
+
+# Dependencies (agar baad mein Composer use karein)
+/vendor/
